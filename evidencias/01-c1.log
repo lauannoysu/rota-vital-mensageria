@@ -1,0 +1,44 @@
+$ python -u consumidor.py C1
+2026-12-01T17:05:32.554 [C1 pid=14200] PRONTO
+2026-12-01T17:05:34.327 [C1 pid=14200] PROCESSADA guia=G-R-001 hospital=H-Recife MessageId=c8e905b8-eeb6-43b8-9689-57c2d2fa3cfd ApproximateReceiveCount=1
+2026-12-01T17:05:34.332 [C1 pid=14200] ACK DeleteMessage guia=G-R-001 MessageId=c8e905b8-eeb6-43b8-9689-57c2d2fa3cfd ApproximateReceiveCount=1
+2026-12-01T17:05:34.535 [C1 pid=14200] PROCESSADA guia=G-R-002 hospital=H-Recife MessageId=126a1fa2-1597-49e9-be44-3a6cc827a149 ApproximateReceiveCount=1
+2026-12-01T17:05:34.538 [C1 pid=14200] ACK DeleteMessage guia=G-R-002 MessageId=126a1fa2-1597-49e9-be44-3a6cc827a149 ApproximateReceiveCount=1
+2026-12-01T17:05:34.741 [C1 pid=14200] PROCESSADA guia=G-R-003 hospital=H-Recife MessageId=0849e75e-6462-480d-a373-d37a4c9e8140 ApproximateReceiveCount=1
+2026-12-01T17:05:34.745 [C1 pid=14200] ACK DeleteMessage guia=G-R-003 MessageId=0849e75e-6462-480d-a373-d37a4c9e8140 ApproximateReceiveCount=1
+2026-12-01T17:05:34.948 [C1 pid=14200] PROCESSADA guia=G-R-004 hospital=H-Recife MessageId=7cf7de63-cc8f-40b1-ae2e-d8177e5c2cb1 ApproximateReceiveCount=1
+2026-12-01T17:05:34.954 [C1 pid=14200] ACK DeleteMessage guia=G-R-004 MessageId=7cf7de63-cc8f-40b1-ae2e-d8177e5c2cb1 ApproximateReceiveCount=1
+2026-12-01T17:05:35.507 [C1 pid=14200] PROCESSADA guia=G-R-005 hospital=H-Recife MessageId=0da1d2ea-f91a-4e6f-af84-7fab9a0791c4 ApproximateReceiveCount=1
+2026-12-01T17:05:35.512 [C1 pid=14200] ACK DeleteMessage guia=G-R-005 MessageId=0da1d2ea-f91a-4e6f-af84-7fab9a0791c4 ApproximateReceiveCount=1
+2026-12-01T17:05:35.715 [C1 pid=14200] PROCESSADA guia=G-R-006 hospital=H-Recife MessageId=b621419e-27d2-464b-bb47-83cd49086d4c ApproximateReceiveCount=1
+2026-12-01T17:05:35.719 [C1 pid=14200] ACK DeleteMessage guia=G-R-006 MessageId=b621419e-27d2-464b-bb47-83cd49086d4c ApproximateReceiveCount=1
+2026-12-01T17:05:35.923 [C1 pid=14200] PROCESSADA guia=G-R-007 hospital=H-Recife MessageId=8f5de94f-e9b0-42df-b68e-2482664f3865 ApproximateReceiveCount=1
+2026-12-01T17:05:35.928 [C1 pid=14200] ACK DeleteMessage guia=G-R-007 MessageId=8f5de94f-e9b0-42df-b68e-2482664f3865 ApproximateReceiveCount=1
+2026-12-01T17:05:36.131 [C1 pid=14200] PROCESSADA guia=G-R-008 hospital=H-Recife MessageId=c6cee5ff-708a-46de-8d83-25e2fa220156 ApproximateReceiveCount=1
+2026-12-01T17:05:36.135 [C1 pid=14200] ACK DeleteMessage guia=G-R-008 MessageId=c6cee5ff-708a-46de-8d83-25e2fa220156 ApproximateReceiveCount=1
+2026-12-01T17:05:36.688 [C1 pid=14200] PROCESSADA guia=G-R-009 hospital=H-Recife MessageId=13ce67be-d73e-4e04-a13a-0593e18a9637 ApproximateReceiveCount=1
+2026-12-01T17:05:36.694 [C1 pid=14200] ACK DeleteMessage guia=G-R-009 MessageId=13ce67be-d73e-4e04-a13a-0593e18a9637 ApproximateReceiveCount=1
+2026-12-01T17:05:36.898 [C1 pid=14200] PROCESSADA guia=G-R-010 hospital=H-Recife MessageId=7a1e2ecb-8f59-402d-adf4-6678dcae1a77 ApproximateReceiveCount=1
+2026-12-01T17:05:36.902 [C1 pid=14200] ACK DeleteMessage guia=G-R-010 MessageId=7a1e2ecb-8f59-402d-adf4-6678dcae1a77 ApproximateReceiveCount=1
+2026-12-01T17:05:37.456 [C1 pid=14200] PROCESSADA guia=G-R-011 hospital=H-Recife MessageId=8d858583-ac9d-4ae1-8cba-b889d6f2aa44 ApproximateReceiveCount=1
+2026-12-01T17:05:37.461 [C1 pid=14200] ACK DeleteMessage guia=G-R-011 MessageId=8d858583-ac9d-4ae1-8cba-b889d6f2aa44 ApproximateReceiveCount=1
+2026-12-01T17:05:37.665 [C1 pid=14200] PROCESSADA guia=G-R-012 hospital=H-Recife MessageId=39a9c976-9762-4165-86e9-a97df1329677 ApproximateReceiveCount=1
+2026-12-01T17:05:37.669 [C1 pid=14200] ACK DeleteMessage guia=G-R-012 MessageId=39a9c976-9762-4165-86e9-a97df1329677 ApproximateReceiveCount=1
+2026-12-01T17:05:37.874 [C1 pid=14200] PROCESSADA guia=G-R-013 hospital=H-Recife MessageId=7c35d90a-67a0-46d0-a5c5-fad581c64154 ApproximateReceiveCount=1
+2026-12-01T17:05:37.878 [C1 pid=14200] ACK DeleteMessage guia=G-R-013 MessageId=7c35d90a-67a0-46d0-a5c5-fad581c64154 ApproximateReceiveCount=1
+2026-12-01T17:05:38.082 [C1 pid=14200] PROCESSADA guia=G-R-014 hospital=H-Recife MessageId=bd4887bd-f1a1-4dd0-bcf5-8e9a76bc64ce ApproximateReceiveCount=1
+2026-12-01T17:05:38.087 [C1 pid=14200] ACK DeleteMessage guia=G-R-014 MessageId=bd4887bd-f1a1-4dd0-bcf5-8e9a76bc64ce ApproximateReceiveCount=1
+2026-12-01T17:05:38.642 [C1 pid=14200] PROCESSADA guia=G-R-015 hospital=H-Recife MessageId=0f4f153f-e676-4164-8924-6a88d817b84b ApproximateReceiveCount=1
+2026-12-01T17:05:38.646 [C1 pid=14200] ACK DeleteMessage guia=G-R-015 MessageId=0f4f153f-e676-4164-8924-6a88d817b84b ApproximateReceiveCount=1
+2026-12-01T17:05:38.850 [C1 pid=14200] PROCESSADA guia=G-R-016 hospital=H-Recife MessageId=b31496f4-6d05-4c7e-a08c-b028103a00a3 ApproximateReceiveCount=1
+2026-12-01T17:05:38.854 [C1 pid=14200] ACK DeleteMessage guia=G-R-016 MessageId=b31496f4-6d05-4c7e-a08c-b028103a00a3 ApproximateReceiveCount=1
+2026-12-01T17:05:39.058 [C1 pid=14200] PROCESSADA guia=G-R-017 hospital=H-Recife MessageId=fc8da820-574c-4a53-9ad6-4b4e11b2571f ApproximateReceiveCount=1
+2026-12-01T17:05:39.061 [C1 pid=14200] ACK DeleteMessage guia=G-R-017 MessageId=fc8da820-574c-4a53-9ad6-4b4e11b2571f ApproximateReceiveCount=1
+2026-12-01T17:05:39.264 [C1 pid=14200] PROCESSADA guia=G-R-018 hospital=H-Recife MessageId=bc8fb458-988a-44e0-b336-1496016359bf ApproximateReceiveCount=1
+2026-12-01T17:05:39.269 [C1 pid=14200] ACK DeleteMessage guia=G-R-018 MessageId=bc8fb458-988a-44e0-b336-1496016359bf ApproximateReceiveCount=1
+2026-12-01T17:05:39.822 [C1 pid=14200] PROCESSADA guia=G-R-019 hospital=H-Recife MessageId=fc6be1da-85d2-4d17-a4b5-949eea468546 ApproximateReceiveCount=1
+2026-12-01T17:05:39.826 [C1 pid=14200] ACK DeleteMessage guia=G-R-019 MessageId=fc6be1da-85d2-4d17-a4b5-949eea468546 ApproximateReceiveCount=1
+2026-12-01T17:05:40.029 [C1 pid=14200] PROCESSADA guia=G-R-020 hospital=H-Recife MessageId=c36d97f8-a291-4833-ac54-79284e9252a9 ApproximateReceiveCount=1
+2026-12-01T17:05:40.035 [C1 pid=14200] ACK DeleteMessage guia=G-R-020 MessageId=c36d97f8-a291-4833-ac54-79284e9252a9 ApproximateReceiveCount=1
+2026-12-01T17:05:40.038 [C1 pid=14200] FALHA MessageId=14d53208-45b5-4297-98b1-2986e4511a86 ApproximateReceiveCount=1 | mensagem sem requisicaoId valido | sem DeleteMessage
+2026-12-01T17:05:55.055 [C1 pid=14200] FALHA MessageId=14d53208-45b5-4297-98b1-2986e4511a86 ApproximateReceiveCount=2 | mensagem sem requisicaoId valido | sem DeleteMessage

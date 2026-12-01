@@ -1,0 +1,6 @@
+$ python -u fila.py limpar
+PurgeQueue OK. Mensagens removidas da fila local.
+QueueUrl=http://localhost:9324/000000000000/guias
+VisibilityTimeout=15
+ApproximateNumberOfMessages=0
+ApproximateNumberOfMessagesNotVisible=0

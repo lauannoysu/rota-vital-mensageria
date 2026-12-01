@@ -1,0 +1,2 @@
+$ docker ps --filter name=rota-vital-mensageria --format "{{.Image}} | {{.Status}} | {{.Ports}}"
+softwaremill/elasticmq-native:1.7.1 | Up 7 minutes | 127.0.0.1:9324->9324/tcp

@@ -1,0 +1,16 @@
+$ python -u consumidor.py C2
+2026-12-01T17:05:56.964 [C2 pid=1912] PRONTO
+2026-12-01T17:05:58.731 [C2 pid=1912] PROCESSADA guia=G-R-001 hospital=H-Recife MessageId=283e9401-d49d-4990-b898-81a5fa1b51a7 ApproximateReceiveCount=1
+2026-12-01T17:05:58.736 [C2 pid=1912] ACK DeleteMessage guia=G-R-001 MessageId=283e9401-d49d-4990-b898-81a5fa1b51a7 ApproximateReceiveCount=1
+2026-12-01T17:05:59.290 [C2 pid=1912] PROCESSADA guia=G-R-005 hospital=H-Recife MessageId=029774bd-310b-42fc-83d7-18b32f5aeab7 ApproximateReceiveCount=1
+2026-12-01T17:05:59.296 [C2 pid=1912] ACK DeleteMessage guia=G-R-005 MessageId=029774bd-310b-42fc-83d7-18b32f5aeab7 ApproximateReceiveCount=1
+2026-12-01T17:05:59.852 [C2 pid=1912] PROCESSADA guia=G-R-009 hospital=H-Recife MessageId=7638aa64-1111-481b-9211-095d9e0e3714 ApproximateReceiveCount=1
+2026-12-01T17:05:59.855 [C2 pid=1912] ACK DeleteMessage guia=G-R-009 MessageId=7638aa64-1111-481b-9211-095d9e0e3714 ApproximateReceiveCount=1
+2026-12-01T17:06:00.059 [C2 pid=1912] PROCESSADA guia=G-R-012 hospital=H-Recife MessageId=5c3d0356-73d4-4229-82c9-b7d5815dc164 ApproximateReceiveCount=1
+2026-12-01T17:06:00.062 [C2 pid=1912] ACK DeleteMessage guia=G-R-012 MessageId=5c3d0356-73d4-4229-82c9-b7d5815dc164 ApproximateReceiveCount=1
+2026-12-01T17:06:00.266 [C2 pid=1912] PROCESSADA guia=G-R-013 hospital=H-Recife MessageId=f9bfcae6-a5e7-4acb-9628-ad49d0bdda26 ApproximateReceiveCount=1
+2026-12-01T17:06:00.272 [C2 pid=1912] ACK DeleteMessage guia=G-R-013 MessageId=f9bfcae6-a5e7-4acb-9628-ad49d0bdda26 ApproximateReceiveCount=1
+2026-12-01T17:06:00.825 [C2 pid=1912] PROCESSADA guia=G-R-015 hospital=H-Recife MessageId=3ffed0ad-7e93-4825-a03f-46129da0c699 ApproximateReceiveCount=1
+2026-12-01T17:06:00.829 [C2 pid=1912] ACK DeleteMessage guia=G-R-015 MessageId=3ffed0ad-7e93-4825-a03f-46129da0c699 ApproximateReceiveCount=1
+2026-12-01T17:06:01.382 [C2 pid=1912] PROCESSADA guia=G-R-019 hospital=H-Recife MessageId=f65f91f1-4e88-4d5a-b8d3-0adb37893cc7 ApproximateReceiveCount=1
+2026-12-01T17:06:01.386 [C2 pid=1912] ACK DeleteMessage guia=G-R-019 MessageId=f65f91f1-4e88-4d5a-b8d3-0adb37893cc7 ApproximateReceiveCount=1

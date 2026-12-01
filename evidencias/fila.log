@@ -1,0 +1,5 @@
+$ python -u fila.py criar
+QueueUrl=http://localhost:9324/000000000000/guias
+VisibilityTimeout=15
+ApproximateNumberOfMessages=0
+ApproximateNumberOfMessagesNotVisible=0

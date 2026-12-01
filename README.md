@@ -1,6 +1,10 @@
-# Rota Vital · Mensageria
+# HemoBit · Mensageria para guias de transporte
 
-Atividade Individual 2 de Infraestrutura de Software, ADS, CESAR School. Um produtor publica pedidos de guias e um ou dois consumidores processam o mesmo lote de trabalho em uma fila **Standard** compatível com Amazon SQS.
+Atividade Individual 2 de Infraestrutura de Software, ADS, CESAR School.
+
+No HemoBit, o projeto do meu grupo para o cenário Rota Vital, o hospital solicita hemocomponentes e pode acompanhar o pedido. Na Atividade 1, usei esse cenário para montar uma função que recebe os dados da solicitação, incluindo as bolsas reservadas, e gera uma guia didática de transporte. [Projeto HemoBit](https://github.com/brenocrruz/projeto-hemobit) · [Minha Atividade 1](https://github.com/lauannoysu/hemobit-serverless)
+
+Nesta atividade, quis ver como a emissão poderia funcionar se os pedidos entrassem em uma fila. Usei dados fictícios e simulei a geração da guia no próprio consumidor. Rodei o produtor com um consumidor e depois com dois para observar como eles confirmavam os pedidos, dividiam o trabalho e recebiam de novo uma mensagem que falhou.
 
 ## Como executar
 
@@ -16,7 +20,7 @@ docker ps --filter name=rota-vital-mensageria
 .\.venv\Scripts\python.exe fila.py criar
 ```
 
-A criação deve imprimir a URL da fila `guias`, `VisibilityTimeout=15` e as contagens iniciais. O produtor publica 20 pedidos com `requisicaoId` e um pedido inválido que contém só o hospital.
+A criação deve imprimir a URL da fila `guias`, `VisibilityTimeout=15` e as contagens iniciais. O produtor publica 20 pedidos fictícios de emissão de guia com `requisicaoId` e um pedido inválido que contém só o hospital.
 
 1. No primeiro ensaio, rode `.\.venv\Scripts\python.exe consumidor.py C1` em um terminal e `.\.venv\Scripts\python.exe produtor.py` em outro. Aguarde as 20 confirmações e duas entregas do mesmo pedido inválido.
 2. Pare o consumidor com **Ctrl+C**. Limpe a fila local com `.\.venv\Scripts\python.exe fila.py limpar` para remover a mensagem inválida do primeiro ensaio.
@@ -45,7 +49,7 @@ Os logs completos e a legenda das capturas estão em [evidencias/](evidencias/).
 2. **Como o trabalho se dividiu e o que aconteceu com a ordem?** C1 confirmou 13 guias e C2 confirmou 7. A sequência de confirmações ficou fora da ordem de envio. Por exemplo, `R-003` foi confirmado antes de `R-001`. Em uma fila Standard do Amazon SQS a ordem é mantida por melhor esforço. Uma entrega pode chegar fora de ordem e consumidores em paralelo também podem concluir em ordem diferente da publicação. [Filas Standard do Amazon SQS](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/standard-queues.html)
 3. **Como lidar com entregas duplicadas?** O processamento precisa ser idempotente. Em produção eu salvaria a guia com uma restrição de unicidade para `requisicaoId` e usaria uma inserção atômica que retornasse a guia já existente em caso de conflito. Se o processo cair depois de gravar a guia e antes de confirmar, a nova entrega pode recuperar a mesma guia e confirmar a mensagem. Neste laboratório a emissão é simulada e não há persistência.
 4. **Como funcionaram o visibility timeout e a DLQ?** Depois de ser recebido, o pedido fica temporariamente invisível. O inválido ficou sem `DeleteMessage`, voltou depois de aproximadamente 15 s com o mesmo `MessageId` e o contador passou de 1 para 2. Uma DLQ recebe mensagens que excederam o limite configurado de tentativas, para investigação ou reprocessamento. [Visibility timeout](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-visibility-timeout.html) · [Dead-letter queues](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html)
-5. **Qual a diferença para o hospital?** Na chamada direta, o hospital aguarda a emissão e já recebe a guia ou o erro. Via fila, o hospital pode receber logo um protocolo de aceitação e consultar a guia depois. A fila absorve picos, permite dividir a carga e repetir tentativas após falhas. Em troca, a guia fica pronta em um momento posterior e o sistema precisa acompanhar o status, lidar com duplicatas e avisar o hospital quando houver falha definitiva.
+5. **Qual a diferença para o hospital no HemoBit?** Se a emissão fosse síncrona, o hospital esperaria a guia ficar pronta e receberia a guia ou o erro na mesma resposta. Com a fila, o HemoBit poderia confirmar que aceitou o pedido e mostrar o andamento na consulta da solicitação. Isso ajudaria a lidar com picos de pedidos e a repetir tentativas após falhas. Em troca, o hospital teria de consultar a guia depois, e o HemoBit precisaria registrar o andamento, evitar guias duplicadas e avisar quando uma falha fosse definitiva.
 
 ## Uso de IA
 
